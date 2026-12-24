@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nicocost33.github.io/writing-archive/sitemap.xml
